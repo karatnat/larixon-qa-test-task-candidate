@@ -1,4 +1,4 @@
-### Repository for Candidate
+### Repository for Candidate (Python/Pytest)
 
 #### Prerequisite
 Clone this repository
